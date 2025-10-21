@@ -1,0 +1,8 @@
+C:\Users\Senai.CATEAS21104172\Downloads\projeto\projeto.interface\projeto.interface\obj\Debug\net7.0-windows\projeto.interface.csproj.AssemblyReference.cache
+C:\Users\Senai.CATEAS21104172\Downloads\projeto\projeto.interface\projeto.interface\obj\Debug\net7.0-windows\Form1.resources
+C:\Users\Senai.CATEAS21104172\Downloads\projeto\projeto.interface\projeto.interface\obj\Debug\net7.0-windows\projeto.interface.Properties.Resources.resources
+C:\Users\Senai.CATEAS21104172\Downloads\projeto\projeto.interface\projeto.interface\obj\Debug\net7.0-windows\projeto.interface.csproj.GenerateResource.cache
+C:\Users\Senai.CATEAS21104172\Downloads\projeto\projeto.interface\projeto.interface\obj\Debug\net7.0-windows\projeto.interface.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Senai.CATEAS21104172\Downloads\projeto\projeto.interface\projeto.interface\obj\Debug\net7.0-windows\projeto.interface.AssemblyInfoInputs.cache
+C:\Users\Senai.CATEAS21104172\Downloads\projeto\projeto.interface\projeto.interface\obj\Debug\net7.0-windows\projeto.interface.AssemblyInfo.cs
+C:\Users\Senai.CATEAS21104172\Downloads\projeto\projeto.interface\projeto.interface\obj\Debug\net7.0-windows\projeto.interface.csproj.CoreCompileInputs.cache
